@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dnf私服速递 | 2026地下城与勇士私服 | 极速体验</title>
+  <meta name="description" content="dnf私服速递——2026最快的地下城与勇士私服导航。110级、100级、95级dnf私服极速直达，高爆率满级体验，秒开不等待。">
+  <meta name="keywords" content="dnf私服,地下城与勇士私服,dnf私服导航,dnf公益服,dnf私服推荐,dnf私服排行,dnfsf">
+  <meta property="og:title" content="dnf私服速递 | 2026地下城与勇士私服极速导航">
+  <meta property="og:description" content="2026最快的地下城与勇士私服导航，极速直达，秒开不等待。">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --red: #dc2626;
+      --red2: #ef4444;
+      --bg: #fafafa;
+      --card: #fff;
+      --text: #171717;
+      --muted: #737373;
+      --line: #e5e5e5;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;font-size:16px}
+    body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%}
+
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+    .topbar{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100}
+    .topbar .container{display:flex;align-items:center;justify-content:space-between;height:56px}
+    .logo{font-weight:900;font-size:1.15rem;letter-spacing:-0.5px}
+    .logo .r{color:var(--red)}
+    .top-nav{display:flex;gap:24px;align-items:center}
+    .top-nav a{font-size:0.84rem;font-weight:500;color:var(--muted);transition:color .2s}
+    .top-nav a:hover{color:var(--red)}
+    .top-nav .pill{padding:7px 20px;background:var(--red);color:#fff;border-radius:20px;font-weight:700;font-size:0.82rem}
+    .top-nav .pill:hover{color:#fff;filter:brightness(1.1)}
+    .burger{display:none;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--text)}
+
+    .hero{padding:72px 0 56px;text-align:center}
+    .hero .speed-icon{font-size:3.5rem;margin-bottom:16px}
+    .hero h1{font-size:clamp(2rem,5vw,2.8rem);font-weight:900;line-height:1.2;margin-bottom:14px}
+    .hero h1 .r{color:var(--red)}
+    .hero p{color:var(--muted);max-width:480px;margin:0 auto 28px;font-size:1rem}
+    .hero-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:6px;padding:12px 30px;border-radius:24px;font-weight:700;font-size:0.92rem;transition:all .3s}
+    .btn-red{background:var(--red);color:#fff;box-shadow:0 4px 16px rgba(220,38,38,0.2)}
+    .btn-red:hover{transform:translateY(-1px);box-shadow:0 8px 28px rgba(220,38,38,0.3)}
+    .btn-line{border:2px solid var(--line);color:var(--text);background:#fff}
+    .btn-line:hover{border-color:var(--red);color:var(--red)}
+
+    .stat-row{display:flex;justify-content:center;gap:40px;margin-top:40px;flex-wrap:wrap}
+    .stat-row .item{text-align:center}
+    .stat-row .n{font-size:2rem;font-weight:900;color:var(--red)}
+    .stat-row .l{font-size:0.8rem;color:var(--muted);margin-top:2px}
+    .stat-row .sep{width:1px;background:var(--line)}
+
+    .sec{padding:64px 0}
+    .sec.bg-grey{background:#f5f5f5}
+    .sec-head{text-align:center;margin-bottom:44px}
+    .sec-head .tag{font-size:0.72rem;font-weight:700;color:var(--red);letter-spacing:2px;margin-bottom:8px}
+    .sec-head h2{font-size:1.8rem;font-weight:900}
+    .sec-head h2 em{color:var(--red);font-style:normal}
+    .sec-head .sub{color:var(--muted);font-size:0.9rem;margin-top:6px}
+
+    .card-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{
+      background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px 20px;
+      transition:all .3s;text-align:center;
+    }
+    .card:hover{box-shadow:0 8px 30px rgba(0,0,0,0.06);transform:translateY(-3px)}
+    .card .ico{font-size:2rem;margin-bottom:12px}
+    .card h3{font-size:0.95rem;font-weight:800;margin-bottom:6px}
+    .card p{font-size:0.8rem;color:var(--muted)}
+
+    .list-col{display:flex;flex-direction:column;gap:10px;max-width:800px;margin:0 auto}
+    .list-item{
+      display:flex;align-items:center;gap:16px;padding:16px 20px;background:var(--card);
+      border:1px solid var(--line);border-radius:10px;transition:all .3s;
+    }
+    .list-item:hover{box-shadow:0 4px 20px rgba(0,0,0,0.06);border-color:var(--red2)}
+    .list-item .pos{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:0.9rem;flex-shrink:0;background:#f5f5f5;color:var(--muted)}
+    .list-item:first-child .pos{background:var(--red);color:#fff}
+    .list-item .info{flex:1;min-width:0}
+    .list-item .info .name{font-weight:700;font-size:0.95rem}
+    .list-item .info .ver{font-size:0.78rem;color:var(--muted)}
+    .list-item .go{padding:7px 20px;border-radius:20px;background:var(--red);color:#fff;font-weight:700;font-size:0.82rem;flex-shrink:0;transition:filter .2s}
+    .list-item .go:hover{filter:brightness(1.1)}
+
+    .faq-rows{max-width:700px;margin:0 auto}
+    .faq-rows details{border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--card)}
+    .faq-rows summary{padding:16px 20px;font-weight:700;font-size:0.92rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+    .faq-rows summary::-webkit-details-marker{display:none}
+    .faq-rows summary::after{content:"▾";color:var(--red)}
+    .faq-rows details[open] summary::after{content:"▴"}
+    .faq-rows .ans{padding:0 20px 16px;color:var(--muted);font-size:0.84rem}
+
+    .cta-strip{background:var(--red);color:#fff;text-align:center;padding:56px 0}
+    .cta-strip h2{font-size:1.6rem;font-weight:900;margin-bottom:8px}
+    .cta-strip p{opacity:0.85;margin-bottom:20px}
+    .cta-strip .btn-white{display:inline-block;padding:12px 32px;border-radius:24px;background:#fff;color:var(--red);font-weight:700;font-size:0.92rem;transition:transform .3s}
+    .cta-strip .btn-white:hover{transform:scale(1.03)}
+
+    .site-footer{text-align:center;padding:28px 0;color:var(--muted);font-size:0.78rem;border-top:1px solid var(--line)}
+
+    @media(max-width:768px){
+      .top-nav{display:none}
+      .burger{display:block}
+      .top-nav.open{display:flex;flex-direction:column;position:absolute;top:56px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:16px 20px;gap:12px}
+      .card-grid{grid-template-columns:repeat(2,1fr)}
+      .list-item{flex-wrap:wrap}
+      .list-item .go{width:100%;text-align:center}
+      .stat-row{gap:20px}
+    }
+    @media(max-width:480px){.card-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<script src="https://www.taizhou.me/dnfsogou.js"></script>
+
+<header class="topbar">
+  <div class="container">
+    <a href="#" class="logo">dnf<span class="r">私服</span>速递</a>
+    <button class="burger" onclick="document.querySelector('.top-nav').classList.toggle('open')">☰</button>
+    <nav class="top-nav">
+      <a href="#features">亮点</a>
+      <a href="#list">速递列表</a>
+      <a href="#faq">问答</a>
+      <a href="#list" class="pill">极速开玩</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="speed-icon">⚡</div>
+      <h1><span class="r">dnf私服</span>极速导航</h1>
+      <p>聚合全网最优质的<strong>地下城与勇士私服</strong>，一秒钟找到最适合你的<strong>dnf私服</strong>世界，即刻开战不等待。</p>
+      <div class="hero-actions">
+        <a href="#list" class="btn btn-red">⚡ 极速进入</a>
+        <a href="#features" class="btn btn-line">了解详情</a>
+      </div>
+      <div class="stat-row">
+        <div class="item"><div class="n">500+</div><div class="l">收录私服</div></div>
+        <div class="sep"></div>
+        <div class="item"><div class="n">100K+</div><div class="l">月活玩家</div></div>
+        <div class="sep"></div>
+        <div class="item"><div class="n">秒开</div><div class="l">极速直达</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="sec bg-grey">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">FEATURES</div>
+        <h2>为什么选择<em>dnf私服</em></h2>
+        <p class="sub">地下城与勇士私服的硬核优势</p>
+      </div>
+      <div class="card-grid">
+        <div class="card"><div class="ico">🔥</div><h3>超高爆率</h3><p>dnf私服专属掉落，史诗装备轻松毕业</p></div>
+        <div class="card"><div class="ico">⚡</div><h3>满级开局</h3><p>地下城与勇士私服上线满级，直通顶级副本</p></div>
+        <div class="card"><div class="ico">🎯</div><h3>全职业开放</h3><p>dnf私服收录所有职业觉醒，技能完整</p></div>
+        <div class="card"><div class="ico">🛡️</div><h3>长久稳定</h3><p>只推荐运营超一年的地下城与勇士私服</p></div>
+        <div class="card"><div class="ico">🔄</div><h3>版本同步</h3><p>dnf私服紧跟官方，新内容第一时间更新</p></div>
+        <div class="card"><div class="ico">💎</div><h3>福利丰厚</h3><p>地下城与勇士私服每日送礼，零氪畅玩</p></div>
+        <div class="card"><div class="ico">💬</div><h3>活跃社区</h3><p>dnf私服玩家社群，组队交易随时开战</p></div>
+        <div class="card"><div class="ico">🏆</div><h3>多版本覆盖</h3><p>110级到70级，每种地下城与勇士私服都有</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">SPEED LIST</div>
+        <h2><em>dnf私服</em>速递列表</h2>
+        <p class="sub">2026年6月 · 极速直达</p>
+      </div>
+      <div class="list-col">
+        <div class="list-item">
+          <div class="pos">1</div>
+          <div class="info"><div class="name">阿拉德·神域 dnf私服</div><div class="ver">110级 · 高爆率 · 12,800在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+        <div class="list-item">
+          <div class="pos">2</div>
+          <div class="info"><div class="name">天界·战魂 地下城与勇士私服</div><div class="ver">95级 · 复古 · 9,200在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+        <div class="list-item">
+          <div class="pos">3</div>
+          <div class="info"><div class="name">魔界·暗影 dnf私服</div><div class="ver">100级 · 超变 · 7,500在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+        <div class="list-item">
+          <div class="pos">4</div>
+          <div class="info"><div class="name">虚祖·剑魂 dnf私服</div><div class="ver">110级 · 新服 · 6,800在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+        <div class="list-item">
+          <div class="pos">5</div>
+          <div class="info"><div class="name">贝尔玛尔·荣耀 地下城与勇士私服</div><div class="ver">100级 · 中变 · 5,100在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+        <div class="list-item">
+          <div class="pos">6</div>
+          <div class="info"><div class="name">斯顿雪域 dnf私服</div><div class="ver">85级 · 怀旧 · 4,300在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+        <div class="list-item">
+          <div class="pos">7</div>
+          <div class="info"><div class="name">暗黑城·裂空 dnf私服</div><div class="ver">110级 · 高爆 · 3,900在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+        <div class="list-item">
+          <div class="pos">8</div>
+          <div class="info"><div class="name">诺斯玛尔·斩影 地下城与勇士私服</div><div class="ver">100级 · 新服 · 3,600在线</div></div>
+          <a href="#" class="go">极速进入</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="sec bg-grey">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">FAQ</div>
+        <h2><em>dnf私服</em>常见问题</h2>
+        <p class="sub">关于地下城与勇士私服你想知道的</p>
+      </div>
+      <div class="faq-rows">
+        <details><summary>什么是dnf私服？</summary><div class="ans">dnf私服是由第三方搭建的地下城与勇士游戏服务器，提供更高的经验倍率、装备爆率和丰富福利，让玩家快速体验游戏核心乐趣。</div></details>
+        <details><summary>dnf私服和官服有什么区别？</summary><div class="ans">地下城与勇士私服升级速度更快、装备获取更轻松、消费更低。许多dnf私服还提供独家活动和自定义玩法内容。</div></details>
+        <details><summary>如何选择靠谱的dnf私服？</summary><div class="ans">选择dnf私服应关注运营时长、在线人数、玩家口碑和更新频率。本站收录的地下城与勇士私服都经过人工审核验证。</div></details>
+        <details><summary>玩dnf私服需要花钱吗？</summary><div class="ans">绝大多数dnf私服完全免费，上线即送满级角色和基础装备。部分地下城与勇士私服提供可选内购，但消费远低于官服。</div></details>
+        <details><summary>支持哪些版本？</summary><div class="ans">主流dnf私服覆盖110级到70级多个版本，从最新内容到经典怀旧，每位玩家都能找到适合自己的地下城与勇士私服。</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="container">
+      <h2>准备好了吗？立即进入dnf私服</h2>
+      <p>选择你的地下城与勇士私服，一秒开战</p>
+      <a href="#list" class="btn-white">⚡ 极速进入</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container"><p>&copy; 2026 dnf私服速递 — 地下城与勇士私服极速导航</p></div>
+</footer>
+
+</body>
+</html>
